@@ -1,0 +1,268 @@
+/* ===========================
+   Theme & variables
+   =========================== */
+:root{
+  --bg: #d9e6f7;
+  --brand-dark: #3b73b8;
+  --brand-mid: #759dd0;
+  --accent: #22558d;
+  --muted: #b9b9b9;
+  --panel: #fff;
+  --stripe-a: #e9f3ff;
+  --stripe-b: #f7fbff;
+  --box-shadow: 2px 2px 6px rgba(0,0,0,0.08);
+  --radius: 8px;
+  --max-width: 1100px;
+}
+
+/* ===========================
+   Base
+   =========================== */
+* { box-sizing: border-box; }
+html,body { height:100%; margin:0; font-family: "Arial", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background:var(--bg); color:#222; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; color:#174a78; }
+
+/* ===========================
+   Header / Nav
+   =========================== */
+.site-header { background: linear-gradient(to bottom, var(--brand-dark), var(--brand-mid), var(--brand-dark)); padding:8px 0; box-shadow: 0 1px 0 rgba(0,0,0,0.06); }
+.top-nav { max-width:var(--max-width); margin:0 auto; position:relative; display:flex; align-items:center; padding:0 12px; }
+.logo img { height:28px; display:block; margin-right:auto; position:absolute; left:12px; top:6px; border-radius:2px; }
+.nav-list { display:flex; gap:28px; margin:0 auto; padding:8px 0; list-style:none; justify-content:center; align-items:center; }
+.nav-link { color:#fff; font-weight:600; text-transform:lowercase; opacity:0.98; }
+.nav-link:hover { color:#dbe9ff; text-decoration:overline; text-decoration-thickness:2px; }
+
+/* ===========================
+   Layout grid
+   =========================== */
+.main-grid { max-width:var(--max-width); margin:20px auto; display:grid; grid-template-columns: 220px 1fr 300px; gap:18px; padding:0 12px; align-items:start; }
+
+/* Panels */
+.profile-card, .side-block, .col-center { background:var(--panel); border-radius:var(--radius); box-shadow:var(--box-shadow); padding:16px; }
+
+/* LEFT column */
+.col-left { display:flex; flex-direction:column; gap:14px; }
+.profile-img { width:100%; border-radius:4px; display:block; object-fit:cover; }
+.profile-name { margin:10px 0 4px; font-size:1.05rem; color:var(--accent); font-weight:700; }
+.profile-meta { margin:0 0 8px; color:var(--muted); font-size:0.9rem; }
+.profile-change { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.profile-change input { padding: 6px 10px; border-radius: 6px; border: 1px solid #ccd7e0; font-size: 0.9rem; }
+.profile-change button { width: 100%; max-width: 220px; margin: 0 auto; display: block; }
+.change-name-box { margin-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+.change-name-box input { padding: 6px 10px; border-radius: 6px; border: 1px solid #ccd7e0; font-size: 0.9rem; }
+.change-name-box button { width: 100%; max-width: 200px; margin: 0 auto; display: block; }
+
+
+/* Actions / side menu */
+.actions-top { list-style:none; padding:0; margin:0 0 8px 0; display:flex; gap:8px; flex-direction:column; }
+.action-link { color:var(--accent); padding:6px 8px; display:inline-block; border-radius:6px; }
+.side-menu { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; /*gap:8px;*/ }
+.side-link { display:block; padding:8px 10px; border:1px solid #d5e4f5; /*border-radius:6px;*/ color:var(--accent); background:#fbfdff; }
+
+/* CENTER column */
+.col-center { display:flex; flex-direction:column; gap:12px; }
+.page-title { font-size:1.6rem; margin:0 0 8px; font-weight:700; color:var(--accent); }
+.stats-list { display:flex; gap:12px; list-style:none; padding:8px; margin:0; border:1px solid #d5e4f5; border-radius:6px; font-size:0.9rem; align-items:center; }
+.stats-list li { text-align:center; min-width:64px; }
+.stat-emoji { display:block; margin-top:6px; }
+
+/* striped paragraph */
+.striped { font-style: italic; background: repeating-linear-gradient(to bottom, var(--stripe-a) 0, var(--stripe-a) 50px, var(--stripe-b) 36px, var(--stripe-b) 72px); line-height:15px; padding:8px; border-radius:6px; }
+
+/* button */
+.btn-primary { background:#879ab8; color:#fff; font-weight:700; border:1px solid #7d90ae; padding:8px 14px; border-radius:6px 6px 0 0; cursor:pointer; }
+.btn-primary:hover { filter:brightness(0.95); }
+
+/* profile details table */
+.tabela { width:100%; border-collapse:collapse; }
+.tabela td { padding:6px 8px; vertical-align:top; }
+.tabela tr:nth-child(odd) { background:var(--stripe-a); }
+.tabela tr:nth-child(even) { background:var(--stripe-b); }
+.tabela td:first-child { text-align:right; color:var(--muted); width:34%; padding-right:12px; font-weight:600; }
+
+/* RIGHT column */
+.col-right { display:flex; flex-direction:column; gap:10px; }
+.side-title { margin:0 0 5px; font-size:1rem; color:var(--accent); }
+.gallery { display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; }
+.item { text-align:center; font-size:12px; color:var(--accent); /*background:#000;*/ padding:4px; border-radius:6px; }
+.item img { width:100%; height:80px; object-fit:cover; border-radius:4px; background:#f3eff3; border:1px solid #f3eff3; }
+
+/* footer */
+.site-footer { max-width:var(--max-width); margin:18px auto; padding:8px 12px; display:flex; gap:12px; align-items:center; justify-content:center; background:var(--panel); border-radius:8px; color:gray; }
+.footer-logo { height:25px; border-radius:3px; }
+.footer-text { font-size:0.95rem; }
+.footer-sep { color:#999; }
+
+/* small utilities */
+.muted { color:var(--accent); font-size:0.9rem; }
+.view-all a { font-size:0.95rem; }
+
+/* responsive */
+@media (max-width:980px){
+  .main-grid { grid-template-columns: 1fr; }
+  .logo img { position:static; margin:0 8px 0 0; }
+  .nav-list { gap:12px; font-size:0.95rem; }
+  .gallery .item img { height:70px; }
+}
+
+/* ===========================
+   MOBILE VIEW — Orkut Clássico
+   Ativa abaixo de 768px
+   =========================== */
+@media (max-width: 768px) {
+
+  /* ---------- Geral ---------- */
+  body {
+    font-size: 15px;
+  }
+
+  .main-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px;
+    margin-top: 12px;
+  }
+
+  /* Remove colunas laterais (fica tudo empilhado) */
+  .col-left,
+  .col-center,
+  .col-right {
+    width: 100%;
+  }
+
+
+  /* ---------- HEADER ---------- */
+  .top-nav {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .logo img {
+    position: static;
+    margin: 0 auto 10px auto;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+  }
+
+
+  /* ---------- Perfil (coluna esquerda) ---------- */
+  .profile-card {
+    text-align: center;
+  }
+
+  .profile-img {
+    width: 45%;
+    max-width: 160px;
+    margin: 0 auto 12px;
+	display: block;
+  }
+
+  .profile-name {
+    font-size: 1.3rem;
+  }
+
+  .profile-meta {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+
+  /* ---------- Ações principais ---------- */
+  .actions-top {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .action-link {
+    text-align: center;
+    width: 100%;
+    max-width: 240px;
+    padding: 8px 0;
+  }
+
+  .side-menu {
+    gap: 5px;
+  }
+
+  .side-link {
+    padding: 10px;
+    text-align: center;
+  }
+
+
+  /* ---------- Stats ---------- */
+  .stats-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .stats-list li {
+    min-width: 70px;
+  }
+
+
+  /* ---------- Sorte do Dia ---------- */
+  .striped {
+    font-size: 0.95rem;
+    padding: 10px;
+}
+
+
+  /* ---------- Botão social + tabela ---------- */
+  .btn-primary {
+    width: 100%;
+    max-width: 240px;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .details {
+    margin-top: 10px;
+  }
+
+  .tabela td:first-child {
+    width: 40%;
+  }
+
+
+  /* ---------- Galeria (amigos / comunidades) ---------- */
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .item img {
+    height: 70px;
+  }
+
+
+  /* ---------- Rodapé ---------- */
+  .site-footer {
+    flex-wrap: wrap;
+    padding: 12px 8px;
+    gap: 8px;
+  }
+
+  .footer-logo {
+    height: 22px;
+  }
+
+  .footer-text {
+    text-align: center;
+    width: 100%;
+  }
+
+  .footer-sep {
+    display: none;
+  }
+}

@@ -1,0 +1,136 @@
+body {
+ background-color: #ccc;
+}
+header{
+  background-color: black;
+  padding: 1px;
+  
+  }
+menu{
+  background-color: lime;
+  }
+
+section{
+  background-color: orange;
+  padding: 2%;
+}
+nav{
+background-color: lightpink;
+}
+main{
+  margin: 0 auto;
+  width: 80%;
+  background-color: red;
+  display: grid;
+  grid-template-columns: 20% 60% 20%;
+  grid-template-rows: 100%;
+  grid-gap: 5px;
+}
+article{
+  background-color: #fff;
+  padding: 2%;
+  border: 2% solid #FEDD9B;
+  margin: 2%;
+  text-align: justify;
+}
+aside{
+  padding: 2%;
+  background-color: yellow;
+}
+footer{
+  background-color: cyan;
+}
+#link_{
+  text-decoration: none;
+}
+#link_:hover{
+  text-decoration: overline;
+  text-decoration-thickness: 4px;
+}
+
+#flexbox-row{
+  display: flex;
+  flex-direction: row;
+}
+#flexbox-col{
+  display: flex;
+  flex-direction: column;
+}
+#grid-col{
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px 100px 100px;
+  /*grid-template-rows: ;*/
+}
+
+#absolute{
+  position: absolute;
+  top: 200px;
+  left: 550px;
+  }
+  
+  #relative{
+    position: relative;
+    left: 550px;
+    top: 180px; /*nesse caso, são 180px em relação a posição natural, e não referente ao topo da page*/
+  }
+  
+  #fixed{
+    position: fixed;
+    color: #fff;
+    top: 8px;
+    right: 0;
+    width: 50px;
+  }
+
+.titulos{
+  font-weight: normal;
+  font-size: 20px;
+  color: blue;
+}
+p{
+color: #0e032e;
+font-size: 12px;
+font-family: Arial;
+padding: 20px;
+font-family: helvetica, sans-serif, arial;
+}
+p::first-line{
+color: purple;
+text-transform: uppercase;
+}
+.ul-menu{
+list-style: none;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 35px;
+padding: 0;
+margin: 0;
+}
+.li-menu{}
+a:hover{
+  color: red;
+}
+
+
+.img {
+width: 394px;
+border: 3px inset yellow;
+}
+#container-texto {
+width: 382px;
+background-color: blue;
+height: 150px;
+overflow: auto;
+margin-top: 20px;
+padding-left: 5px;
+padding-right: 5px;
+border: 4px dashed grey;
+}
+.texto {
+font-weight: bold;
+text-decoration: underline;
+}
+
+/*FORMATAÇÃO DA CALCULADORA*/
+

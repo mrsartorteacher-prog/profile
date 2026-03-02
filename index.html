@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!-- Este repositório é um estudo de estruturas HTML sem fins lucrativos e não deve ser reproduzido sem autorização -->
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prática — Perfil</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="top-nav" aria-label="Main navigation">
+      <div class="logo">
+        <img src="img/sartor-.png" alt="Sartor logo" />
+      </div>
+
+      <ul class="nav-list" role="menubar">
+        <li><a href="#" class="nav-link">página inicial</a></li>
+        <li><a href="#" class="nav-link">perfil</a></li>
+        <li><a href="#" class="nav-link">página de recados</a></li>
+        <li><a href="#" class="nav-link">amigos</a></li>
+        <li><a href="#" class="nav-link">comunidades</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-grid">
+    <!-- LEFT COLUMN: profile / menu -->
+    <aside class="col-left" aria-labelledby="profile-heading">
+      <section class="profile-card" id="profile">
+        <img src="profile.png" alt="Foto de perfil" class="profile-img" />
+		<h2 id="profile-heading" class="profile-name">Erik Sartor</h2>
+        <p class="profile-meta">masculino · São Paulo - SP · Brasil</p>
+        <hr />
+      
+      <nav class="actions" aria-label="Profile actions">
+        <ul class="actions-top">
+          <li><a href="#" class="action-link">🧑 + amigo</a></li>
+          <li><a href="#" class="action-link">🚫 denunciar abuso</a></li>
+          <li><a href="#" class="action-link">mais »</a></li>
+        </ul>
+		
+        <hr />
+
+        <ul class="side-menu">
+          <li><a href="#" class="side-link">🧑 perfil</a></li>
+          <li><a href="#" class="side-link">📝 recados</a></li>
+          <li><a href="#" class="side-link">📸 fotos</a></li>
+          <li><a href="#" class="side-link">📹 vídeos</a></li>
+          <li><a href="#" class="side-link">☀️ depoimentos</a></li>
+        </ul>
+		<hr />
+		<p>Trocar foto de perfil</p>
+		<div class="profile-change">
+			<input type="text" id="newPhotoUrl" placeholder="Cole a URL da imagem" />
+			<button id="changePhotoBtn" class="btn-primary">carregar</button>
+		</div>
+		<p>Trocar nome do perfil</p>
+		<div class="change-name-box">
+			<input type="text" id="newProfileName" placeholder="Digite o novo nome">
+			<button id="changeNameBtn" class="btn-primary">trocar nome</button>
+		</div>
+      </nav>
+	  </section>
+    </aside>
+
+    <!-- CENTER COLUMN: main article -->
+    <article class="col-center">
+      <h1 class="page-title">Erik Sartor</h1>
+
+      <ul class="stats-list" aria-hidden="false">
+        <li>recados<br><span class="stat-emoji">📝 150</span></li>
+        <li>fotos<br><span class="stat-emoji">📸 12</span></li>
+        <li>vídeos<br><span class="stat-emoji">📹 15</span></li>
+        <li>fãs<br><span class="stat-emoji">⭐ 1</span></li>
+        <li>confiável<br><span class="stat-emoji">🙂🙂🙂</span></li>
+        <li>legal<br><span class="stat-emoji">🧊🧊🧊</span></li>
+        <li>sexy<br><span class="stat-emoji">❤️❤️🤍</span></li>
+      </ul>
+
+      <hr />
+
+      <p class="striped">
+        <strong>Sorte do dia:</strong>&nbsp;Sua criatividade e visão única podem trazer soluções surpreendentes para problemas.
+      </p>
+
+      <hr />
+
+      <div class="social-row">
+        <button id="socialBtn" class="btn-primary" type="button">social</button>
+      </div>
+
+      <section id="profileDetails" class="details" aria-live="polite">
+        <!-- Conteúdo inicial (será substituído ao clicar em social) Foi utilizada tabela como referência nostálgica às tabulações web dos anos 90/00 -->
+        <table class="tabela">
+          <tbody>
+            <tr>
+              <td class="muted">**Clique no botão social para carregar**</td>
+              <td></td>
+            </tr>
+            <tr><td>relacionamento:</td><td></td></tr>
+            <tr><td>aniversário:</td><td></td></tr>
+            <tr><td>idade:</td><td></td></tr>
+            <tr><td>interesses:</td><td></td></tr>
+            <tr><td>quem eu sou:</td><td></td></tr>
+            <tr><td>filhos:</td><td></td></tr>
+            <tr><td>etnia:</td><td></td></tr>
+            <tr><td>humor:</td><td></td></tr>
+            <tr><td>orientação sexual:</td><td></td></tr>
+            <tr><td>estilo:</td><td></td></tr>
+            <tr><td>fumo:</td><td></td></tr>
+            <tr><td>bebo:</td><td></td></tr>
+            <tr><td>PETS:</td><td></td></tr>
+            <tr><td>moro:</td><td></td></tr>
+            <tr><td>cidade natal:</td><td></td></tr>
+            <tr><td>página web:</td><td></td></tr>
+            <tr><td>paixões:</td><td></td></tr>
+            <tr><td>esporte:</td><td></td></tr>
+            <tr><td>atividades:</td><td></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </article>
+
+    <!-- RIGHT COLUMN: friends & communities -->
+    <aside class="col-right">
+      <section class="side-block">
+        <h3 class="side-title">amigos (+999)</h3>
+        <hr />
+        <div class="gallery" aria-hidden="false">
+          <div class="item"><img src="img/img0.jpg" alt="? Tom Marvolo Riddle"><p>aquele que não pode ser nomeado (5)</p></div>
+          <div class="item"><img src="img/img1.jpg" alt="Hermione Granger"><p>Hermione Granger(456)</p></div>
+          <div class="item"><img src="img/zerinho.jpg" alt="zerinho jonny"><p>Z♥e♥r♥i♥n♥h♥o♥ ♥J♥o♥n♥n♥y(789)</p></div>
+          <div class="item"><img src="img/ron-weasley.jpg" alt="Ronald Weasley"><p>RoN wEaSlEy (500)</p></div>
+          <div class="item"><img src="img/img2.jpg" alt="Draco Malfoy"><p>ძՐค८૦ (333)</p></div>
+          <div class="item"><img src="img/lovegood.png" alt="Luna Lovegood"><p>Lnuɐ Loʌǝƃoop(987)</p></div>
+          <div class="item"><img src="img/HARRYPOTTER.jpg" alt="HARRY POTTER"><p>Potter Harry(+999)</p></div>
+          <div class="item"><img src="img/Geena.jpg" alt="Gina Weasley in not 13 years old yet"><p>💖 𝔊𝔦𝔫𝔢𝔳𝔯𝔞 𝔚𝔢𝔞𝔰𝔩𝔢𝔶 +13 𝔶𝔬 ミ💖彡(+999)</p></div>
+          <div class="item"><img src="img/peeves.webp" alt="Peeves"><p>P̸̗͔̫͆͊͑̓̎̑ͅe̵̤̲̰͍͖̘̤̬̫̓ͅe̸̬͍͂v̵̤͎͍͎͍̹͓̗̐̾͗͠ȩ̷̧̬̹͙̺͖͚͘ͅs̷̛̞̳̻̥̝̝͇̠̮̐̐̔͛͗̂̆̆ͅ(666)</p></div>
+        </div>
+        <hr />
+        <p class="view-all"><a href="#">ver todos</a></p>
+      </section>
+
+      <section class="side-block">
+      <section class="side-block">
+        <h3 class="side-title">comunidades (123)</h3>
+        <hr />
+        <div class="gallery">
+          <div class="item"><img src="img/001.png" alt=""><p>Eu lambo a tampinha do danone</p></div>
+          <div class="item"><img src="img/002.png" alt=""><p>Eu Odeio Acordar Cedo</p></div>
+          <div class="item"><img src="img/003.png" alt=""><p>HarryϟManíacos</p></div>
+          <div class="item"><img src="img/004.png" alt=""><p>Fãs do ator Leonarod da Vinci</p></div>
+          <div class="item"><img src="img/005.png" alt=""><p>Eu amo Chocolate</p></div>
+          <div class="item"><img src="img/006.png" alt=""><p>Deus me disse: desce e arrasa!</p></div>
+          <div class="item"><img src="img/007.png" alt=""><p>Tocava Campainha e Corria</p></div>
+          <div class="item"><img src="img/008.png" alt=""><p>Eu ofereço comida no MSN</p></div>
+          <div class="item"><img src="img/009.jpg" alt=""><p>Profeta diário</p></div>
+        </div>
+        <hr />
+        <p class="view-all"><a href="#">ver todos</a></p>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <span class="footer-sep">|</span>
+    <img class="footer-logo" src="img/sartor-.png" alt="logo" />
+    <span id="greet" class="footer-text">Saudações</span>
+    <span class="footer-sep">|</span>
+    <span id="semana" class="footer-text">Dia:</span>
+    <span class="footer-sep">|</span>
+    <span id="currentTime" class="footer-text" aria-live="polite"></span>
+    <span class="footer-sep">|</span>
+  </footer>
+</body>
+</html>

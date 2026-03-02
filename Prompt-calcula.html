@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prática</title>
+    <style>
+body{
+	background-color: #90ac84;
+	margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+    font-size:1rem;
+    font-weight:400;
+    line-height:1.5;
+    color:#212529;
+    text-align:left;
+}
+img{
+    cursor: pointer; /* cursor de mãozinha */
+        }
+    </style>
+</head>
+
+<body>
+	<p><a id="link_" href="layout-da-pagina-exemplo.html">Voltar</a></p>
+	<div id="currentTime"></div>
+	<br>
+	<div>
+		<img src="https://www.wikihow.com/images/thumb/f/f7/Use-a-Calculator-Step-1.jpg/v4-460px-Use-a-Calculator-Step-1.jpg" alt="imagem de uma calculadora" width="50%" onclick="calculadora()">
+		<div>
+		<ul>
+			<li>Somar ou adição: +</li>
+			<li>Sobtração: -</li>
+			<li>Divisão: /</li>
+			<li>Multiplicação: *</li>
+			<li>Potência ou Exponenciação: **</li>
+		</ul>
+		</div>
+	</div>
+	<script type="text/javascript">
+		function somar(a,b) { return a + b; }
+		function subtrair(a,b) { return a - b;}
+		function multiplicar(a,b) { return a * b;}
+		function dividir(a,b) { return a / b;}
+		function expoente(a,b) {return a ** b;}
+		
+		function calculadora(){
+		var num1 = Number(prompt("Insira o primeiro valor: "));
+		var operador = prompt("Insira o operador (+, -, *, /, **): ");
+		var num2 = Number(prompt("Insira o segundo valor: "));
+		
+		
+		// verificação do operador ternario encadeado
+		let resultado;
+
+        if (operador === "/" && num2 === 0) {
+            resultado = "#DIV/0!: Não é possível dividir por zero. Segundo valor precisa ser maior que zero";
+        } else {
+            resultado = (operador === "+") ? somar(num1,num2) :
+                        (operador === "-") ? subtrair(num1,num2) :
+                        (operador === "*") ? multiplicar(num1,num2) :
+                        (operador === "/" || operador === "\\") ? dividir(num1, num2) :
+						(operador === "**") ? expoente(num1,num2) :
+                        "ERRO! Escolha um operador";
+        }
+
+        alert("O resultado é: " + resultado);
+		}
+	</script>
+</body>
+</html>
